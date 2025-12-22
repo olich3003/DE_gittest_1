@@ -12,10 +12,8 @@ mkdir /var/run/sshd
 echo 'root:root' | chpasswd
 
 nano /etc/ssh/sshd_config
-# убрать комментарии: Port 22 и PermitRootLogin yes
 
 /usr/sbin/sshd
-# выйти из контейнера: Ctrl+P, Ctrl+Q
 ```
 
 ## Тестирование

@@ -42,7 +42,7 @@ eval rsync -avz $RSYNC_OPTS \
     "${REMOTE_HOST}:${REMOTE_DIR}/"
 
 if [ $? -eq 0 ]; then
-    echo "✓ Синхронизация завершена успешно"
+    echo "Синхронизация завершена успешно"
     
     # показываем статистику
     echo ""

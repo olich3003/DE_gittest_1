@@ -42,7 +42,7 @@ echo "Загрузка CPU: ${CPU_USAGE}%"
 CPU_INT=$(printf "%.0f" "$CPU_USAGE")
 
 if [ "$CPU_INT" -gt "$THRESHOLD" ]; then
-    echo "⚠️  ВНИМАНИЕ: Высокая загрузка CPU (больше ${THRESHOLD}%)!"
+    echo "ВНИМАНИЕ: Высокая загрузка CPU (больше ${THRESHOLD}%)!"
     
     echo ""
     echo "Топ-10 процессов по CPU:"
@@ -59,7 +59,7 @@ if [ "$CPU_INT" -gt "$THRESHOLD" ]; then
         fi
     fi
 else
-    echo "✓ Загрузка CPU в норме"
+    echo "Загрузка CPU в норме"
 fi
 
 echo ""

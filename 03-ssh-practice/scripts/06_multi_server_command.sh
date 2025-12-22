@@ -40,14 +40,14 @@ while IFS= read -r server; do
     
     # выполняем команду с таймаутом
     if ssh $SSH_OPTS "$SERVER_HOST" "$COMMAND" 2>&1; then
-        echo "✓ OK"
+        echo "OK"
     else
-        echo "✗ Ошибка подключения"
+        echo "Ошибка подключения"
     fi
     
 done < "$SERVERS_FILE"
 
 echo ""
 echo "=========================================="
-echo "Готово!"
+echo "Готово"
 
