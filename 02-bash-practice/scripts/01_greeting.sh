@@ -10,3 +10,4 @@ read age
 
 echo "Привет, $name! Тебе $age лет."
 
+

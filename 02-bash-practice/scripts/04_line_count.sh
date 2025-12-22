@@ -17,3 +17,4 @@ fi
 lines=$(wc -l < "$filename")
 echo "В файле $filename найдено $lines строк"
 
+

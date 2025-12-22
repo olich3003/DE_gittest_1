@@ -18,3 +18,4 @@ read b
 result=$(add_numbers $a $b)
 echo "Сумма: $result"
 
+

@@ -10,3 +10,4 @@ tar -czf "$archive_name" "$directory"
 
 echo "Создан архив: $archive_name"
 
+
