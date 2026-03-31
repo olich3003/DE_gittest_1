@@ -68,7 +68,3 @@ git reset --soft HEAD~1     # отменить коммит но изменен�
 git reset --hard HEAD~1     # удалить коммит и изменения
 git revert хеш-коммита      # создать новый коммит который отменяет старый
 ```
-
----
-
-репо: https://github.com/olich3003/DE_gittest_1
